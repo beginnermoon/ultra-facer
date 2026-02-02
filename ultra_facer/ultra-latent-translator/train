@@ -1,0 +1,25 @@
+python scripts/train.py \
+--dataset_type=ffhq_aging \
+--exp_dir=/home/mamoon/ultra_facer/experiments/run2 \
+--workers=1 \
+--batch_size=3 \
+--test_batch_size=3 \
+--test_workers=1 \
+--val_interval=25000 \
+--save_interval=1000 \
+--id_lambda=0.1 \
+--lpips_lambda=0.1 \
+--lpips_lambda_aging=0.1 \
+--lpips_lambda_crop=0.6 \
+--l2_lambda=0.25 \
+--l2_lambda_aging=0.25 \
+--l2_lambda_crop=1 \
+--w_norm_lambda=0.005 \
+--aging_lambda=0 \
+--eye_bags_lambda=0.25 \
+--cycle_lambda=1 \
+--input_nc=4 \
+--start_from_encoded_w_plus \
+--target_eye_bags=uniform_random \
+--checkpoint_path='/home/mamoon/ultra_facer/experiments/run1/checkpoints/iteration_4000.pt' \
+--use_weighted_id_loss  

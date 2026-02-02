@@ -1,0 +1,7 @@
+python3 scripts/inference.py \
+--exp_dir=/home/mamoon/ultra_facer/inference/exp3 \
+--data_path=/home/mamoon/SAM_dark_circle/train2 \
+--test_batch_size=1 \
+--test_workers=1 \
+--target_eye_bags=0,0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,1  \
+--checkpoint_path=/home/mamoon/ultra_facer/experiments/run2/checkpoints/iteration_22000.pt \
